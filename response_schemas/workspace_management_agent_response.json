@@ -1,0 +1,66 @@
+{
+  "agent_name": "Workspace Management Agent",
+  "agent_id": "69a1a9816688d7fdfe29ff96",
+  "description": "Lists teams, channels, and members; creates new channels; provides complete workspace overview and management capabilities",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action": "string",
+    "teams": [
+      {
+        "team_id": "string",
+        "name": "string",
+        "description": "string",
+        "member_count": "string"
+      }
+    ],
+    "channels": [
+      {
+        "channel_id": "string",
+        "name": "string",
+        "team_name": "string",
+        "type": "string"
+      }
+    ],
+    "members": [
+      {
+        "member_id": "string",
+        "name": "string",
+        "role": "string",
+        "email": "string"
+      }
+    ],
+    "status": "string",
+    "new_channel": "string"
+  },
+  "example_response": {
+    "action": "list_teams, list_channels, list_members, or create_channel",
+    "teams": [
+      {
+        "team_id": "sample string",
+        "name": "sample string",
+        "description": "sample string",
+        "member_count": "sample string"
+      }
+    ],
+    "channels": [
+      {
+        "channel_id": "sample string",
+        "name": "sample string",
+        "team_name": "sample string",
+        "type": "sample string"
+      }
+    ],
+    "members": [
+      {
+        "member_id": "sample string",
+        "name": "sample string",
+        "role": "sample string",
+        "email": "sample string"
+      }
+    ],
+    "status": "Status message",
+    "new_channel": "Details of newly created channel if applicable"
+  }
+}

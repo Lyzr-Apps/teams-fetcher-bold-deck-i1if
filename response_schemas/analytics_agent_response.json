@@ -1,0 +1,52 @@
+{
+  "agent_name": "Analytics Agent",
+  "agent_id": "69a1a98263cead3f400eb189",
+  "description": "Analyzes fetched chat and channel data to generate communication insights including message volume, active channels, and participation patterns",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "generated_at": "string",
+    "stats": {
+      "total_chats": "string",
+      "active_channels": "string",
+      "total_members": "string",
+      "total_teams": "string"
+    },
+    "top_channels": [
+      {
+        "name": "string",
+        "message_count": "string",
+        "member_count": "string",
+        "activity_level": "string"
+      }
+    ],
+    "insights": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "generated_at": "sample string",
+    "stats": {
+      "total_chats": "sample string",
+      "active_channels": "sample string",
+      "total_members": "sample string",
+      "total_teams": "sample string"
+    },
+    "top_channels": [
+      {
+        "name": "sample string",
+        "message_count": "sample string",
+        "member_count": "sample string",
+        "activity_level": "sample string"
+      }
+    ],
+    "insights": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}

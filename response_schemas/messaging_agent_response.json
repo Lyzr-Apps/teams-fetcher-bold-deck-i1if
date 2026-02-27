@@ -1,0 +1,24 @@
+{
+  "agent_name": "Messaging Agent",
+  "agent_id": "69a1a980fcc35a3ce8368681",
+  "description": "Sends messages to Teams channels and chats on behalf of the user, handles composing and delivering channel and chat messages",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "message_sent": "string",
+    "destination": "string",
+    "destination_type": "string",
+    "timestamp": "string",
+    "error_message": "string"
+  },
+  "example_response": {
+    "status": "success or error",
+    "message_sent": "The message that was sent",
+    "destination": "Channel or chat name where message was sent",
+    "destination_type": "channel or chat",
+    "timestamp": "When the message was sent",
+    "error_message": "Error details if failed"
+  }
+}

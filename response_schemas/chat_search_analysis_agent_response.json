@@ -1,0 +1,40 @@
+{
+  "agent_name": "Chat Search & Analysis Agent",
+  "agent_id": "69a1a95c943cd9a49e6408cf",
+  "description": "Fetches chat history and conversation threads from Teams, performs intelligent search and summarization of chat content to help users find information quickly",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "results": [
+      {
+        "chat_id": "string",
+        "topic": "string",
+        "preview": "string",
+        "participants": "string",
+        "timestamp": "string",
+        "channel": "string",
+        "type": "string"
+      }
+    ],
+    "total_results": "number",
+    "search_query": "string"
+  },
+  "example_response": {
+    "summary": "Overall search summary",
+    "results": [
+      {
+        "chat_id": "sample string",
+        "topic": "sample string",
+        "preview": "sample string",
+        "participants": "sample string",
+        "timestamp": "sample string",
+        "channel": "sample string",
+        "type": "sample string"
+      }
+    ],
+    "total_results": 0,
+    "search_query": "The query that was searched"
+  }
+}

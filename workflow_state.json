@@ -1,0 +1,49 @@
+{
+  "workflow": "Teams Command Center",
+  "agents": {
+    "chat_agent": {
+      "agent_id": "69a1a95c943cd9a49e6408cf",
+      "name": "Chat Search & Analysis Agent",
+      "description": "Fetches chat history and conversation threads from Teams, performs intelligent search and summarization of chat content to help users find information quickly",
+      "model": "gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": ["MSTEAMS_LIST_CHATS", "MSTEAMS_LIST_CHANNELS", "MSTEAMS_LIST_TEAMS"],
+      "tool_source": "composio"
+    },
+    "messaging_agent": {
+      "agent_id": "69a1a980fcc35a3ce8368681",
+      "name": "Messaging Agent",
+      "description": "Sends messages to Teams channels and chats on behalf of the user, handles composing and delivering channel and chat messages",
+      "model": "gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["MSTEAMS_SEND_CHANNEL_MESSAGE", "MSTEAMS_SEND_CHAT_MESSAGE"],
+      "tool_source": "composio"
+    },
+    "workspace_agent": {
+      "agent_id": "69a1a9816688d7fdfe29ff96",
+      "name": "Workspace Management Agent",
+      "description": "Lists teams, channels, and members; creates new channels; provides complete workspace overview and management capabilities",
+      "model": "gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["MSTEAMS_LIST_TEAMS", "MSTEAMS_LIST_CHANNELS", "MSTEAMS_CREATE_CHANNEL", "MSTEAMS_LIST_MEMBERS"],
+      "tool_source": "composio"
+    },
+    "analytics_agent": {
+      "agent_id": "69a1a98263cead3f400eb189",
+      "name": "Analytics Agent",
+      "description": "Analyzes fetched chat and channel data to generate communication insights including message volume, active channels, and participation patterns",
+      "model": "gpt-4o",
+      "provider_id": "openai",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": ["MSTEAMS_LIST_CHATS", "MSTEAMS_LIST_CHANNELS", "MSTEAMS_LIST_TEAMS", "MSTEAMS_LIST_MEMBERS"],
+      "tool_source": "composio"
+    }
+  }
+}
